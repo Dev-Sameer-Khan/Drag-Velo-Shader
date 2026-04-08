@@ -29,7 +29,7 @@ const App = () => {
         .divideScalar(deltaTime)
 
       // Limit the velocity magnitude
-      const MAX_VELOCITY = 10;
+      const MAX_VELOCITY = 50;
       if (newVelocity.length() > MAX_VELOCITY) {
         newVelocity = newVelocity.setLength(MAX_VELOCITY);
       }
