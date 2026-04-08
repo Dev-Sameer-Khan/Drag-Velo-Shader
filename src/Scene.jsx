@@ -27,8 +27,8 @@ const vertex = `
     vUv = uv;
     vec3 nPosition = position;
 
-    nPosition.y += sin(uv.x * 3.14159265) * uVelo.y * 0.1;
-    nPosition.x += sin(uv.y * 3.14159265) * uVelo.x * 0.1;
+    nPosition.y += sin(uv.x * 3.14159265) * uVelo.y * 0.2;
+    nPosition.x += sin(uv.y * 3.14159265) * uVelo.x * 0.2;
 
     gl_Position = projectionMatrix * modelViewMatrix * vec4(nPosition, 1.0);
   }
